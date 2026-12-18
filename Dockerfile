@@ -1,4 +1,4 @@
-FROM buoyantio/emojivoto-svc-base:v12
+FROM emojivoto-svc-base:v11
 
 ARG svc_name
 
